@@ -103,7 +103,7 @@
    "short_zhang": 217384
   }
  },
- "updated": "2026-11-28T14:56:48.756946+08:00",
+ "updated": "2026-11-29T14:22:14.005199+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -144,8 +144,8 @@
    "hsi": "ok",
    "sse": "ok"
   },
-  "taifex": "err:ReadTimeout:HTTPSConnectionPool(host='www.taifex.com.tw', port=443): Read timed out. (read timeout=25)",
-  "margin_days": 11,
+  "taifex": "ok",
+  "margin_days": 10,
   "trump_src": {
    "truth": 30,
    "zhnews": 25,
