@@ -1,5 +1,11 @@
 {
  "futures": {
+  "2026-12-02": {
+   "foreign": -108075,
+   "trust": 104449,
+   "dealer": -4141,
+   "total": -7767
+  },
   "2026-12-01": {
    "foreign": -110584,
    "trust": 106311,
@@ -53,15 +59,13 @@
    "trust": -1782,
    "dealer": -16,
    "total": -360
-  },
-  "2026-11-18": {
-   "foreign": -2620,
-   "trust": 2347,
-   "dealer": -2486,
-   "total": -2759
   }
  },
  "margin": {
+  "2026-12-02": {
+   "margin_yi": 4341.8,
+   "short_zhang": 202320
+  },
   "2026-12-01": {
    "margin_yi": 4340.52,
    "short_zhang": 190624
@@ -97,13 +101,9 @@
   "2026-11-19": {
    "margin_yi": 4843.68,
    "short_zhang": 209819
-  },
-  "2026-11-18": {
-   "margin_yi": 5080.27,
-   "short_zhang": 193544
   }
  },
- "updated": "2026-12-01T23:00:41.678091+08:00",
+ "updated": "2026-12-03T04:44:49.597776+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -145,23 +145,28 @@
    "sse": "ok"
   },
   "taifex": "ok",
-  "margin_days": 12,
+  "margin_days": 11,
+  "news_err": {
+   "tw": "HTTPError",
+   "us": "HTTPError",
+   "jp": "HTTPError",
+   "kr": "HTTPError",
+   "trump": "HTTPError"
+  },
   "trump_src": {
    "truth": 30,
-   "zhnews": 25,
+   "zhnews": "err:HTTPError",
    "jin10": "err:HTTPError"
   },
-  "trump_count": 55,
+  "trump_count": 30,
   "news_counts": {
-   "tw": 8,
-   "us": 8,
-   "jp": 8,
-   "kr": 8,
-   "trump": 55
+   "tw": 0,
+   "us": 0,
+   "jp": 0,
+   "kr": 0,
+   "trump": 30
   },
   "gemini_models_avail": [
-   "models/gemini-2.5-flash",
-   "models/gemini-2.5-pro",
    "models/gemini-2.5-flash-preview-tts",
    "models/gemini-2.5-pro-preview-tts",
    "models/gemma-4-26b-a4b-it",
@@ -169,6 +174,8 @@
    "models/gemini-flash-latest",
    "models/gemini-flash-lite-latest",
    "models/gemini-pro-latest",
+   "models/gemini-2.5-pro",
+   "models/gemini-2.5-flash",
    "models/gemini-2.5-flash-lite",
    "models/gemini-2.5-flash-image",
    "models/gemini-3-flash-preview",
@@ -186,6 +193,6 @@
    "models/gemini-3.5-flash",
    "models/gemini-3.5-flash-lite"
   ],
-  "gemini_model": "models/gemini-3-flash-preview"
+  "gemini_model": "models/gemini-3.1-flash-lite"
  }
 }
