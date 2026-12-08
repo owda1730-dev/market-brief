@@ -1,5 +1,11 @@
 {
  "futures": {
+  "2026-12-08": {
+   "foreign": -97085,
+   "trust": 96981,
+   "dealer": -1790,
+   "total": -1894
+  },
   "2026-12-07": {
    "foreign": -96978,
    "trust": 97036,
@@ -53,15 +59,13 @@
    "trust": 100918,
    "dealer": -651,
    "total": -5442
-  },
-  "2026-11-24": {
-   "foreign": -103182,
-   "trust": 98014,
-   "dealer": -233,
-   "total": -5401
   }
  },
  "margin": {
+  "2026-12-07": {
+   "margin_yi": 4276.41,
+   "short_zhang": 201177
+  },
   "2026-12-04": {
    "margin_yi": 4369.81,
    "short_zhang": 211508
@@ -97,13 +101,9 @@
   "2026-11-24": {
    "margin_yi": 4535.05,
    "short_zhang": 186613
-  },
-  "2026-11-23": {
-   "margin_yi": 4338.08,
-   "short_zhang": 172957
   }
  },
- "updated": "2026-12-07T15:01:56.791355+08:00",
+ "updated": "2026-12-08T18:19:00.582790+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -145,22 +145,19 @@
    "sse": "ok"
   },
   "taifex": "ok",
-  "margin_days": 10,
-  "news_err": {
-   "kr": "HTTPError"
-  },
+  "margin_days": 11,
   "trump_src": {
    "truth": 30,
-   "zhnews": "err:HTTPError",
+   "zhnews": 25,
    "jin10": "err:HTTPError"
   },
-  "trump_count": 30,
+  "trump_count": 55,
   "news_counts": {
    "tw": 8,
    "us": 8,
    "jp": 8,
-   "kr": 0,
-   "trump": 30
+   "kr": 8,
+   "trump": 55
   },
   "gemini_models_avail": [
    "models/gemini-2.5-flash-preview-tts",
@@ -189,6 +186,6 @@
    "models/gemini-3.5-flash",
    "models/gemini-3.5-flash-lite"
   ],
-  "gemini_model": "models/gemini-3-flash-preview"
+  "gemini_model": "models/gemini-flash-latest"
  }
 }
