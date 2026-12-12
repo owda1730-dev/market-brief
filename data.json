@@ -103,7 +103,7 @@
    "short_zhang": 188175
   }
  },
- "updated": "2026-12-11T22:12:57.166751+08:00",
+ "updated": "2026-12-12T22:06:05.809621+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -145,7 +145,7 @@
    "sse": "ok"
   },
   "taifex": "ok",
-  "margin_days": 11,
+  "margin_days": 10,
   "trump_src": {
    "truth": 30,
    "zhnews": 25,
