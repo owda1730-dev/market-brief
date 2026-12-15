@@ -1,5 +1,11 @@
 {
  "futures": {
+  "2026-12-15": {
+   "foreign": -93429,
+   "trust": 92265,
+   "dealer": 375,
+   "total": -789
+  },
   "2026-12-14": {
    "foreign": -91932,
    "trust": 97075,
@@ -53,15 +59,13 @@
    "trust": 104449,
    "dealer": -4141,
    "total": -7767
-  },
-  "2026-12-01": {
-   "foreign": -110584,
-   "trust": 106311,
-   "dealer": -3889,
-   "total": -8162
   }
  },
  "margin": {
+  "2026-12-15": {
+   "margin_yi": 4180.46,
+   "short_zhang": 203620
+  },
   "2026-12-14": {
    "margin_yi": 4196.54,
    "short_zhang": 215368
@@ -97,13 +101,9 @@
   "2026-12-02": {
    "margin_yi": 4341.8,
    "short_zhang": 202320
-  },
-  "2026-12-01": {
-   "margin_yi": 4340.52,
-   "short_zhang": 190624
   }
  },
- "updated": "2026-12-14T21:08:05.546909+08:00",
+ "updated": "2026-12-16T02:56:39.771861+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -146,10 +146,6 @@
   },
   "taifex": "ok",
   "margin_days": 11,
-  "news_err": {
-   "us": "HTTPError",
-   "trump": "HTTPError"
-  },
   "trump_src": {
    "truth": 30,
    "zhnews": 25,
@@ -158,7 +154,7 @@
   "trump_count": 55,
   "news_counts": {
    "tw": 8,
-   "us": 0,
+   "us": 8,
    "jp": 8,
    "kr": 8,
    "trump": 55
