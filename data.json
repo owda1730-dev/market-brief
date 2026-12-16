@@ -1,5 +1,11 @@
 {
  "futures": {
+  "2026-12-16": {
+   "foreign": -99571,
+   "trust": 94826,
+   "dealer": 120,
+   "total": -4625
+  },
   "2026-12-15": {
    "foreign": -93429,
    "trust": 92265,
@@ -53,12 +59,6 @@
    "trust": 105536,
    "dealer": -3980,
    "total": -5132
-  },
-  "2026-12-02": {
-   "foreign": -108075,
-   "trust": 104449,
-   "dealer": -4141,
-   "total": -7767
   }
  },
  "margin": {
@@ -103,7 +103,7 @@
    "short_zhang": 202320
   }
  },
- "updated": "2026-12-16T02:56:39.771861+08:00",
+ "updated": "2026-12-16T19:22:27.125778+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -145,7 +145,7 @@
    "sse": "ok"
   },
   "taifex": "ok",
-  "margin_days": 11,
+  "margin_days": 10,
   "trump_src": {
    "truth": 30,
    "zhnews": 25,
