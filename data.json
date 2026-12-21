@@ -103,7 +103,7 @@
    "short_zhang": 201177
   }
  },
- "updated": "2026-12-20T12:10:50.399200+08:00",
+ "updated": "2026-12-21T12:41:57.845164+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -186,6 +186,6 @@
    "models/gemini-nano-banana-3",
    "models/gemini-3.5-flash"
   ],
-  "gemini_model": "models/gemini-flash-latest"
+  "gemini_model": "models/gemini-3-flash-preview"
  }
 }
