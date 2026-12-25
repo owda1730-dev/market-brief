@@ -62,6 +62,10 @@
   }
  },
  "margin": {
+  "2026-12-24": {
+   "margin_yi": 4203.95,
+   "short_zhang": 240891
+  },
   "2026-12-23": {
    "margin_yi": 4202.3,
    "short_zhang": 225216
@@ -97,13 +101,9 @@
   "2026-12-11": {
    "margin_yi": 4238.24,
    "short_zhang": 203135
-  },
-  "2026-12-10": {
-   "margin_yi": 4334.03,
-   "short_zhang": 198538
   }
  },
- "updated": "2026-12-24T13:24:48.966676+08:00",
+ "updated": "2026-12-25T13:08:17.198196+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -144,7 +144,7 @@
    "hsi": "ok",
    "sse": "ok"
   },
-  "taifex": "ok",
+  "taifex": "err:HTTPError:403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateExcel",
   "margin_days": 11,
   "trump_src": {
    "truth": 30,
@@ -186,6 +186,6 @@
    "models/gemini-nano-banana-3",
    "models/gemini-3.5-flash"
   ],
-  "gemini_model": "models/gemini-3-flash-preview"
+  "gemini_model": "models/gemini-flash-latest"
  }
 }
