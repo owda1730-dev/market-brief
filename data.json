@@ -103,7 +103,7 @@
    "short_zhang": 203135
   }
  },
- "updated": "2026-12-25T13:08:17.198196+08:00",
+ "updated": "2026-12-26T13:06:10.263646+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -145,7 +145,7 @@
    "sse": "ok"
   },
   "taifex": "err:HTTPError:403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateExcel",
-  "margin_days": 11,
+  "margin_days": 10,
   "trump_src": {
    "truth": 30,
    "zhnews": 25,
@@ -186,6 +186,6 @@
    "models/gemini-nano-banana-3",
    "models/gemini-3.5-flash"
   ],
-  "gemini_model": "models/gemini-flash-latest"
+  "gemini_model": "models/gemini-3-flash-preview"
  }
 }
