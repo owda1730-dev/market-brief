@@ -1,5 +1,11 @@
 {
  "futures": {
+  "2026-12-24": {
+   "foreign": -99484,
+   "trust": 98617,
+   "dealer": -2671,
+   "total": -3538
+  },
   "2026-12-23": {
    "foreign": -98603,
    "trust": 96365,
@@ -53,12 +59,6 @@
    "trust": 94735,
    "dealer": 396,
    "total": -1522
-  },
-  "2026-12-10": {
-   "foreign": -100001,
-   "trust": 99181,
-   "dealer": -2287,
-   "total": -3107
   }
  },
  "margin": {
@@ -103,7 +103,7 @@
    "short_zhang": 203135
   }
  },
- "updated": "2026-12-27T12:54:00.853512+08:00",
+ "updated": "2026-12-28T13:22:17.588039+08:00",
  "status": {
   "version": "v12",
   "prices_ok": [
@@ -144,7 +144,7 @@
    "hsi": "ok",
    "sse": "ok"
   },
-  "taifex": "err:HTTPError:403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futContractsDateExcel",
+  "taifex": "ok",
   "margin_days": 10,
   "trump_src": {
    "truth": 30,
